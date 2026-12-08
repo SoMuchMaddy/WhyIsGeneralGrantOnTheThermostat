@@ -1,10 +1,10 @@
-# Team: TODO team name
+# Team: WhyIsGeneralGrantOnTheThermostat
 
-**Topic:** TODO one sentence describing what your program does.
+**Topic:** our program allows keyboardless shortcuts for simple actions. You can do the shush pose to mute your microphone and cover your ears to mute your sound.
 
 | Name | Role(s) | AI tool used |
 | --- | --- | --- |
-| TODO | Product Owner | TODO (ChatGPT, Gemini, Claude, Copilot, ...) |
+| Maddy | Product Owner | TODO (ChatGPT, Gemini, Claude, Copilot, ...) |
 | TODO | Architect | TODO |
 | TODO | Developer | TODO |
 | TODO | Tester / QA | TODO |

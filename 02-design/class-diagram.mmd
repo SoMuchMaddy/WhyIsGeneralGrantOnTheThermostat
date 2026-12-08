@@ -1,28 +1,37 @@
-s%% Class diagram source (Mermaid).
-%% Render it free at https://mermaid.live and export as class-diagram.png
-%% into this folder. Replace the placeholder classes below with your design:
-%% 3 to 5 classes, at least one interface or abstract class, and at least
-%% one relationship. Use + for public and - for private.
-
 classDiagram
-    class Shape {
+    class AudioControl {
         <<interface>>
-        +area() double
-        +name() String
+        +toggleMicrophoneMute() void
+        +toggleSpeakerMute() void
+        +isMicrophoneMuted() boolean
+        +isSpeakerMuted() boolean
     }
 
-    class Circle {
-        -myRadius : double
-        +Circle(theRadius : double)
-        +area() double
-        +name() String
+    class SimulatedAudioControl {
+        -myMicrophoneMuted : boolean
+        -mySpeakerMuted : boolean
+        +SimulatedAudioControl()
+        +toggleMicrophoneMute() void
+        +toggleSpeakerMute() void
+        +isMicrophoneMuted() boolean
+        +isSpeakerMuted() boolean
+        +toString() String
     }
 
-    class Drawing {
-        -myShapes : List~Shape~
-        +add(theShape : Shape) void
-        +totalArea() double
+    class GestureController {
+        -myAudio : AudioControl
+        +GestureController(theAudio : AudioControl)
+        +handleGesture(theGesture : Gesture) void
+        +toString() String
     }
 
-    Shape <|.. Circle : implements
-    Drawing o-- Shape : contains
+    class Gesture {
+        <<enumeration>>
+        SHUSH
+        COVER_EARS
+        UNKNOWN
+    }
+
+    AudioControl <|.. SimulatedAudioControl : implements
+    GestureController --> AudioControl : uses
+    GestureController ..> Gesture : processes

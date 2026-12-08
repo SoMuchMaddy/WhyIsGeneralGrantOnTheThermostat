@@ -1,13 +1,9 @@
 # Team: WhyIsGeneralGrantOnTheThermostat
 
-**Topic:** our program allows keyboardless shortcuts for simple actions. You can do the shush pose to mute your microphone and cover your ears to mute your sound.
+**Topic:** Gesture Shortcuts: a Windows program that watches your upper body through the webcam and turns poses into audio actions (shush to mute the microphone, cover your ears to mute the sound, thumbs up or down for volume). Built in Python with test-driven development, approved by the instructor.
 
 | Name | Role(s) | AI tool used |
 | --- | --- | --- |
 | Maddy | Product Owner | (ChatGPT, Claude) |
 | Jacob | Architect | None |
 | Keith | Developer/ Tester/ QA | (Claude) |
-
-Roles: Product Owner, Architect, Developer, Tester / QA. In small teams, people
-take two roles. Delete unused rows.
-[test](04-testing/test)

@@ -1,0 +1,28 @@
+%% Class diagram source (Mermaid).
+%% Render it free at https://mermaid.live and export as class-diagram.png
+%% into this folder. Replace the placeholder classes below with your design:
+%% 3 to 5 classes, at least one interface or abstract class, and at least
+%% one relationship. Use + for public and - for private.
+
+classDiagram
+    class Shape {
+        <<interface>>
+        +area() double
+        +name() String
+    }
+
+    class Circle {
+        -myRadius : double
+        +Circle(theRadius : double)
+        +area() double
+        +name() String
+    }
+
+    class Drawing {
+        -myShapes : List~Shape~
+        +add(theShape : Shape) void
+        +totalArea() double
+    }
+
+    Shape <|.. Circle : implements
+    Drawing o-- Shape : contains

@@ -10,3 +10,12 @@ out/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# MediaPipe models, downloaded on first run
+models/

@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2120 1420" width="2120" height="1420">
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.18"/></filter>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#fff" stroke="#555" stroke-width="1.2"/></marker>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#555" stroke-width="1.2"/></marker>
+<marker id="dia" viewBox="0 0 20 12" refX="19" refY="6" markerWidth="18" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#555" stroke-width="1.2"/></marker>
+<marker id="fdia" viewBox="0 0 20 12" refX="19" refY="6" markerWidth="18" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#555" stroke="#555" stroke-width="1.2"/></marker>
+<style>
+text{font-family:Helvetica, Arial, sans-serif;fill:#333333}
+.nm{font-size:13px;font-weight:bold;text-anchor:middle}
+.st{font-size:10px;text-anchor:middle}
+.mb{font-size:11px}
+.lb{font-size:10px}
+.pk{font-size:11px;font-weight:bold;fill:#777}
+.it{font-style:italic}
+.ul{text-decoration:underline}
+</style>
+</defs>
+<rect width="2120" height="1420" fill="#ffffff"/>
+<rect x="60" y="274" width="430" height="676" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-dasharray="5,4"/><text x="70" y="288" class="pk">rules (Strategy pattern)</text>
+<rect x="500" y="724" width="390" height="196" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-dasharray="5,4"/><text x="510" y="738" class="pk">gestures</text>
+<rect x="80" y="974" width="750" height="426" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-dasharray="5,4"/><text x="90" y="988" class="pk">body (camera data, no MediaPipe types)</text>
+<rect x="1100" y="294" width="670" height="796" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-dasharray="5,4"/><text x="1110" y="308" class="pk">audio (Adapter over pycaw)</text>
+<rect x="500" y="14" width="760" height="266" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-dasharray="5,4"/><text x="510" y="28" class="pk">camera (OpenCV + MediaPipe)</text>
+<path d="M100,520 L70,520 L70,460 L275.0,460 L275.0,430" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M100,680 L70,680 L70,460 L275.0,460 L275.0,430" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M100,840 L70,840 L70,460 L275.0,460 L275.0,430" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M1250.0,680 L1250.0,630 L1325.0,630 L1325.0,570" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M1595.0,680 L1595.0,630 L1325.0,630 L1325.0,570" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M520,360 L450,360" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#dia)"/>
+<text x="460" y="354" class="lb" text-anchor="start">1..*  my_rules</text>
+<path d="M1060,360 L1180,360" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="1170" y="354" class="lb" text-anchor="end">1  my_audio</text>
+<path d="M1020,660 L1020,940 L1180,940" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="1170" y="934" class="lb" text-anchor="end">0..*  my_bindings</text>
+<path d="M600,660 L600,760" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="606.0" y="706.0" class="lb" text-anchor="start">uses</text>
+<path d="M450,410 L485,410 L485,800 L520,800" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="489" y="692" class="lb">«create»</text>
+<path d="M680,790 L760,790" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<path d="M720,660 L720,950 L340,950 L340,1010" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="536.0" y="946.0" class="lb" text-anchor="start">reads</text>
+<path d="M380,1040 L520,1040" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#fdia)"/>
+<text x="510" y="1034" class="lb" text-anchor="end">0..*  joints</text>
+<path d="M160,1160 L160,1220" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="166.0" y="1186.0" class="lb" text-anchor="start">keys</text>
+<path d="M1500,960 L1790,960 L1790,400 L1470,400" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="1796.0" y="676.0" class="lb" text-anchor="start">perform on</text>
+<path d="M600,260 L600,330" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="606" y="320" class="lb" text-anchor="start">1  my_shortcuts</text>
+<path d="M1240,200 L1325,200 L1325,330" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="1331" y="320" class="lb" text-anchor="start">1  my_audio (reads)</text>
+<path d="M520,90 L30,90 L30,1040 L100,1040" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="36" y="78" class="lb">«create»</text>
+<g filter="url(#sh)"><rect x="100" y="1220" width="220" height="160" rx="6" fill="#fff" stroke="#9673a6" stroke-width="1.5"/></g>
+<path d="M100,1260 V1226 Q100,1220 106,1220 H314 Q320,1220 320,1226 V1260 Z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+<text x="210.0" y="1235" class="st">«enumeration»</text>
+<text x="210.0" y="1251" class="nm">Joint</text>
+<text x="112" y="1277" class="mb">NOSE</text>
+<text x="112" y="1295" class="mb">MOUTH_LEFT, MOUTH_RIGHT</text>
+<text x="112" y="1313" class="mb">LEFT_EAR, RIGHT_EAR</text>
+<text x="112" y="1331" class="mb">LEFT_SHOULDER, RIGHT_SHOULDER</text>
+<text x="112" y="1349" class="mb">LEFT_WRIST, RIGHT_WRIST</text>
+<text x="112" y="1367" class="mb">LEFT_INDEX, RIGHT_INDEX</text>
+<g filter="url(#sh)"><rect x="520" y="1010" width="290" height="150" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M520,1050 V1016 Q520,1010 526,1010 H804 Q810,1010 810,1016 V1050 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="665.0" y="1025" class="st">«dataclass, frozen»</text>
+<text x="665.0" y="1041" class="nm">Point</text>
+<text x="532" y="1067" class="mb">+ x : float</text>
+<text x="532" y="1085" class="mb">+ y : float</text>
+<text x="532" y="1103" class="mb">+ visibility : float</text>
+<line x1="520" y1="1112" x2="810" y2="1112" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="532" y="1129" class="mb">+ distance_to(the_other : Point) : float</text>
+<text x="532" y="1147" class="mb">+ midpoint(the_other : Point) : Point</text>
+<g filter="url(#sh)"><rect x="100" y="1010" width="280" height="150" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M100,1050 V1016 Q100,1010 106,1010 H374 Q380,1010 380,1016 V1050 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="240.0" y="1025" class="st">«dataclass, frozen»</text>
+<text x="240.0" y="1041" class="nm">BodyFrame</text>
+<text x="112" y="1067" class="mb">+ joints : Mapping[Joint, Point]</text>
+<text x="112" y="1085" class="mb">+ hand_sign : str | None</text>
+<text x="112" y="1103" class="mb">+ hand_score : float</text>
+<line x1="100" y1="1112" x2="380" y2="1112" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="112" y="1129" class="mb">+ get(the_joint : Joint) : Point | None</text>
+<text x="112" y="1147" class="mb">+ shoulder_width() : float | None</text>
+<g filter="url(#sh)"><rect x="100" y="330" width="350" height="100" rx="6" fill="#fff" stroke="#d6b656" stroke-width="1.5"/></g>
+<path d="M100,370 V336 Q100,330 106,330 H444 Q450,330 450,336 V370 Z" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+<text x="275.0" y="345" class="st">«abstract»</text>
+<text x="275.0" y="361" class="nm it">GestureRule</text>
+<line x1="100" y1="396" x2="450" y2="396" stroke="#d6b656" stroke-width="1.5"/>
+<text x="112" y="413" class="mb it">+ detect(the_frame : BodyFrame) : Detection | None</text>
+<g filter="url(#sh)"><rect x="100" y="490" width="350" height="100" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M100,516 V496 Q100,490 106,490 H444 Q450,490 450,496 V516 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="275.0" y="507" class="nm">ShushRule</text>
+<text x="112" y="533" class="mb">- _my_radius : float</text>
+<line x1="100" y1="542" x2="450" y2="542" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="112" y="559" class="mb">+ ShushRule(the_radius : float = 0.35)</text>
+<text x="112" y="577" class="mb">+ detect(the_frame : BodyFrame) : Detection | None</text>
+<g filter="url(#sh)"><rect x="100" y="650" width="350" height="100" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M100,676 V656 Q100,650 106,650 H444 Q450,650 450,656 V676 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="275.0" y="667" class="nm">CoverEarsRule</text>
+<text x="112" y="693" class="mb">- _my_radius : float</text>
+<line x1="100" y1="702" x2="450" y2="702" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="112" y="719" class="mb">+ CoverEarsRule(the_radius : float = 0.45)</text>
+<text x="112" y="737" class="mb">+ detect(the_frame : BodyFrame) : Detection | None</text>
+<g filter="url(#sh)"><rect x="100" y="810" width="350" height="100" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M100,836 V816 Q100,810 106,810 H444 Q450,810 450,816 V836 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="275.0" y="827" class="nm">HandSignRule</text>
+<text x="112" y="853" class="mb">- _my_signs : dict[str, Gesture]</text>
+<line x1="100" y1="862" x2="450" y2="862" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="112" y="879" class="mb">+ HandSignRule()</text>
+<text x="112" y="897" class="mb">+ detect(the_frame : BodyFrame) : Detection | None</text>
+<g filter="url(#sh)"><rect x="520" y="760" width="160" height="110" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M520,800 V766 Q520,760 526,760 H674 Q680,760 680,766 V800 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="600.0" y="775" class="st">«dataclass, frozen»</text>
+<text x="600.0" y="791" class="nm">Detection</text>
+<text x="532" y="817" class="mb">+ gesture : Gesture</text>
+<text x="532" y="835" class="mb">+ confidence : float</text>
+<line x1="520" y1="844" x2="680" y2="844" stroke="#6c8ebf" stroke-width="1.5"/>
+<g filter="url(#sh)"><rect x="760" y="760" width="110" height="140" rx="6" fill="#fff" stroke="#9673a6" stroke-width="1.5"/></g>
+<path d="M760,800 V766 Q760,760 766,760 H864 Q870,760 870,766 V800 Z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+<text x="815.0" y="775" class="st">«enumeration»</text>
+<text x="815.0" y="791" class="nm">Gesture</text>
+<text x="772" y="817" class="mb">SHUSH</text>
+<text x="772" y="835" class="mb">COVER_EARS</text>
+<text x="772" y="853" class="mb">THUMBS_UP</text>
+<text x="772" y="871" class="mb">THUMBS_DOWN</text>
+<text x="772" y="889" class="mb">OPEN_PALM</text>
+<g filter="url(#sh)"><rect x="520" y="330" width="540" height="330" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M520,356 V336 Q520,330 526,330 H1054 Q1060,330 1060,336 V356 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="790.0" y="347" class="nm">GestureShortcuts</text>
+<text x="532" y="373" class="mb">- _my_audio : AudioController</text>
+<text x="532" y="391" class="mb">- _my_rules : list[GestureRule]</text>
+<text x="532" y="409" class="mb">- _my_bindings : dict[Gesture, AudioAction]</text>
+<text x="532" y="427" class="mb">- _my_threshold : float</text>
+<text x="532" y="445" class="mb">- _my_hold_frames : int</text>
+<text x="532" y="463" class="mb">- _my_candidate : Gesture | None</text>
+<text x="532" y="481" class="mb">- _my_streak : int</text>
+<text x="532" y="499" class="mb">- _my_fired : bool</text>
+<line x1="520" y1="508" x2="1060" y2="508" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="532" y="525" class="mb">+ GestureShortcuts(the_audio : AudioController, the_rules : list[GestureRule],</text>
+<text x="532" y="543" class="mb">      the_threshold : float = 0.6, the_hold_frames : int = 5)</text>
+<text x="532" y="561" class="mb">+ bind(the_gesture : Gesture, the_action : AudioAction) : None</text>
+<text x="532" y="579" class="mb">+ unbind(the_gesture : Gesture) : None</text>
+<text x="532" y="597" class="mb">+ get_binding(the_gesture : Gesture) : AudioAction | None</text>
+<text x="532" y="615" class="mb">+ process(the_frame : BodyFrame) : Gesture | None</text>
+<text x="532" y="633" class="mb">- _best_detection(the_frame : BodyFrame) : Detection | None</text>
+<text x="532" y="651" class="mb">- _track(the_gesture : Gesture | None) : bool</text>
+<g filter="url(#sh)"><rect x="520" y="50" width="720" height="210" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M520,76 V56 Q520,50 526,50 H1234 Q1240,50 1240,56 V76 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="880.0" y="67" class="nm">GestureCamera</text>
+<text x="532" y="93" class="mb">- _my_shortcuts : GestureShortcuts</text>
+<text x="532" y="111" class="mb">- _my_audio : AudioController</text>
+<text x="532" y="129" class="mb">- _my_camera_index : int</text>
+<text x="532" y="147" class="mb">- _my_model_dir : Path</text>
+<line x1="520" y1="156" x2="1240" y2="156" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="532" y="173" class="mb">+ GestureCamera(the_shortcuts : GestureShortcuts, the_audio : AudioController, the_camera_index : int = 0)</text>
+<text x="532" y="191" class="mb">+ run() : None</text>
+<text x="532" y="209" class="mb ul">+ to_body_frame(the_pose : PoseLandmarkerResult, the_hands : GestureRecognizerResult) : BodyFrame | None</text>
+<text x="532" y="227" class="mb">- _draw(the_cv2, the_image, the_frame : BodyFrame | None, the_banner : str) : None</text>
+<text x="532" y="245" class="mb">- _ensure_models() : tuple</text>
+<g filter="url(#sh)"><rect x="1180" y="330" width="290" height="240" rx="6" fill="#fff" stroke="#d6b656" stroke-width="1.5"/></g>
+<path d="M1180,370 V336 Q1180,330 1186,330 H1464 Q1470,330 1470,336 V370 Z" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+<text x="1325.0" y="345" class="st">«abstract»</text>
+<text x="1325.0" y="361" class="nm it">AudioController</text>
+<line x1="1180" y1="396" x2="1470" y2="396" stroke="#d6b656" stroke-width="1.5"/>
+<text x="1192" y="413" class="mb it">+ is_microphone_muted() : bool</text>
+<text x="1192" y="431" class="mb it">+ is_sound_muted() : bool</text>
+<text x="1192" y="449" class="mb it">+ get_volume() : int</text>
+<text x="1192" y="467" class="mb it">+ mute_microphone() : None</text>
+<text x="1192" y="485" class="mb it">+ unmute_microphone() : None</text>
+<text x="1192" y="503" class="mb it">+ mute_sound() : None</text>
+<text x="1192" y="521" class="mb it">+ unmute_sound() : None</text>
+<text x="1192" y="539" class="mb it"># _apply_volume(the_volume : int) : None</text>
+<text x="1192" y="557" class="mb">+ change_volume(the_delta : int) : None</text>
+<g filter="url(#sh)"><rect x="1120" y="680" width="260" height="140" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M1120,706 V686 Q1120,680 1126,680 H1374 Q1380,680 1380,686 V706 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="1250.0" y="697" class="nm">MemoryAudio</text>
+<text x="1132" y="723" class="mb">- _my_mic_muted : bool</text>
+<text x="1132" y="741" class="mb">- _my_sound_muted : bool</text>
+<text x="1132" y="759" class="mb">- _my_volume : int</text>
+<line x1="1120" y1="768" x2="1380" y2="768" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="1132" y="785" class="mb">+ MemoryAudio(the_volume : int = 50)</text>
+<text x="1132" y="803" class="mb">(implements every abstract method)</text>
+<g filter="url(#sh)"><rect x="1440" y="680" width="310" height="120" rx="6" fill="#fff" stroke="#6c8ebf" stroke-width="1.5"/></g>
+<path d="M1440,706 V686 Q1440,680 1446,680 H1744 Q1750,680 1750,686 V706 Z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="1595.0" y="697" class="nm">WindowsAudio</text>
+<text x="1452" y="723" class="mb">- _my_speakers : AudioDevice</text>
+<text x="1452" y="741" class="mb">- _my_microphone : AudioDevice</text>
+<line x1="1440" y1="750" x2="1750" y2="750" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="1452" y="767" class="mb">+ WindowsAudio()</text>
+<text x="1452" y="785" class="mb">(implements every abstract method via pycaw)</text>
+<g filter="url(#sh)"><rect x="1180" y="900" width="320" height="170" rx="6" fill="#fff" stroke="#9673a6" stroke-width="1.5"/></g>
+<path d="M1180,940 V906 Q1180,900 1186,900 H1494 Q1500,900 1500,906 V940 Z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+<text x="1340.0" y="915" class="st">«enumeration»</text>
+<text x="1340.0" y="931" class="nm">AudioAction</text>
+<text x="1192" y="957" class="mb">MUTE_MICROPHONE</text>
+<text x="1192" y="975" class="mb">MUTE_SOUND</text>
+<text x="1192" y="993" class="mb">VOLUME_UP</text>
+<text x="1192" y="1011" class="mb">VOLUME_DOWN</text>
+<text x="1192" y="1029" class="mb">UNMUTE_ALL</text>
+<line x1="1180" y1="1038" x2="1500" y2="1038" stroke="#9673a6" stroke-width="1.5"/>
+<text x="1192" y="1055" class="mb">+ perform(the_audio : AudioController) : None</text>
+<g transform="translate(1820,40)">
+<rect width="260" height="230" rx="6" fill="#fff" stroke="#999" stroke-width="1"/>
+<text x="12" y="20" class="nm" text-anchor="start">Legend</text>
+<path d="M14,42 H74" stroke="#555" stroke-width="1.2" marker-end="url(#tri)"/><text x="86" y="46" class="lb">generalization (inherits)</text>
+<path d="M14,66 H74" stroke="#555" stroke-width="1.2" marker-end="url(#open)"/><text x="86" y="70" class="lb">association</text>
+<path d="M14,90 H74" stroke="#555" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/><text x="86" y="94" class="lb">dependency (uses / creates)</text>
+<path d="M14,114 H74" stroke="#555" stroke-width="1.2" marker-start="url(#dia)"/><text x="86" y="118" class="lb">aggregation (whole at diamond)</text>
+<path d="M14,138 H74" stroke="#555" stroke-width="1.2" marker-start="url(#fdia)"/><text x="86" y="142" class="lb">composition (whole at diamond)</text>
+<rect x="14" y="154" width="22" height="12" fill="#dae8fc" stroke="#6c8ebf"/><text x="42" y="164" class="lb">class</text>
+<rect x="120" y="154" width="22" height="12" fill="#fff2cc" stroke="#d6b656"/><text x="148" y="164" class="lb">abstract class</text>
+<rect x="14" y="174" width="22" height="12" fill="#e1d5e7" stroke="#9673a6"/><text x="42" y="184" class="lb">enumeration</text>
+<text x="14" y="206" class="lb">italic = abstract, underline = static</text>
+<text x="14" y="220" class="lb">+ public, - private, # protected</text>
+</g>
+<g transform="translate(1820,290)">
+<rect width="260" height="96" rx="6" fill="#fff" stroke="#999" stroke-width="1"/>
+<text x="12" y="22" class="nm" text-anchor="start">Gesture Shortcuts</text>
+<text x="12" y="42" class="lb">Class diagram, version 1.0</text>
+<text x="12" y="58" class="lb">2026-12-08</text>
+<text x="12" y="80" class="lb" fill="#b85450" style="fill:#b85450;font-weight:bold">WORK-IN-PROGRESS SNAPSHOT (planned design)</text>
+</g>
+</svg>

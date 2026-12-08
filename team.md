@@ -4,10 +4,10 @@
 
 | Name | Role(s) | AI tool used |
 | --- | --- | --- |
-| Maddy | Product Owner | TODO (ChatGPT, Claude) |
-| TODO | Architect | TODO |
-| TODO | Developer | TODO |
-| TODO | Tester / QA | TODO |
+| Maddy | Product Owner | (ChatGPT, Claude) |
+| Jacob | Architect | TODO |
+| Keith | Developer | TODO |
+| Keith | Tester / QA | TODO |
 
 Roles: Product Owner, Architect, Developer, Tester / QA. In small teams, people
 take two roles. Delete unused rows.

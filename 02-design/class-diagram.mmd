@@ -1,37 +1,98 @@
+%% Gesture Shortcuts: class diagram source (Mermaid), version 1.0 work in progress.
+%% The full styled diagram is uml-v1.0-wip.svg. Render this file at https://mermaid.live.
 classDiagram
-    class AudioControl {
-        <<interface>>
-        +toggleMicrophoneMute() void
-        +toggleSpeakerMute() void
-        +isMicrophoneMuted() boolean
-        +isSpeakerMuted() boolean
-    }
+    direction TB
 
-    class SimulatedAudioControl {
-        -myMicrophoneMuted : boolean
-        -mySpeakerMuted : boolean
-        +SimulatedAudioControl()
-        +toggleMicrophoneMute() void
-        +toggleSpeakerMute() void
-        +isMicrophoneMuted() boolean
-        +isSpeakerMuted() boolean
-        +toString() String
+    class GestureCamera {
+        -_my_shortcuts : GestureShortcuts
+        -_my_camera_index : int
+        +run() None
+        +to_body_frame(the_pose, the_hands)$ BodyFrame
     }
-
-    class GestureController {
-        -myAudio : AudioControl
-        +GestureController(theAudio : AudioControl)
-        +handleGesture(theGesture : Gesture) void
-        +toString() String
+    class GestureShortcuts {
+        -_my_audio : AudioController
+        -_my_rules : list~GestureRule~
+        -_my_bindings : dict~Gesture, AudioAction~
+        -_my_threshold : float
+        -_my_hold_frames : int
+        +bind(the_gesture, the_action) None
+        +unbind(the_gesture) None
+        +get_binding(the_gesture) AudioAction
+        +process(the_frame) Gesture
     }
-
+    class GestureRule {
+        <<abstract>>
+        +detect(the_frame)* Detection
+    }
+    class ShushRule {
+        -_my_radius : float
+        +detect(the_frame) Detection
+    }
+    class CoverEarsRule {
+        -_my_radius : float
+        +detect(the_frame) Detection
+    }
+    class HandSignRule {
+        -_my_signs : dict~str, Gesture~
+        +detect(the_frame) Detection
+    }
+    class Detection {
+        +gesture : Gesture
+        +confidence : float
+    }
     class Gesture {
         <<enumeration>>
         SHUSH
         COVER_EARS
-        UNKNOWN
+        THUMBS_UP
+        THUMBS_DOWN
+        OPEN_PALM
+    }
+    class BodyFrame {
+        +joints : Mapping~Joint, Point~
+        +hand_sign : str
+        +hand_score : float
+        +get(the_joint) Point
+        +shoulder_width() float
+    }
+    class Point {
+        +x : float
+        +y : float
+        +visibility : float
+        +distance_to(the_other) float
+    }
+    class AudioController {
+        <<abstract>>
+        +mute_microphone()* None
+        +mute_sound()* None
+        +unmute_microphone()* None
+        +unmute_sound()* None
+        +get_volume()* int
+        +change_volume(the_delta) None
+    }
+    class MemoryAudio
+    class WindowsAudio
+    class AudioAction {
+        <<enumeration>>
+        MUTE_MICROPHONE
+        MUTE_SOUND
+        VOLUME_UP
+        VOLUME_DOWN
+        UNMUTE_ALL
+        +perform(the_audio) None
     }
 
-    AudioControl <|.. SimulatedAudioControl : implements
-    GestureController --> AudioControl : uses
-    GestureController ..> Gesture : processes
+    GestureCamera --> GestureShortcuts
+    GestureCamera ..> BodyFrame : creates
+    GestureShortcuts o-- "1..*" GestureRule
+    GestureShortcuts --> AudioController
+    GestureShortcuts --> AudioAction : bindings
+    GestureRule <|-- ShushRule
+    GestureRule <|-- CoverEarsRule
+    GestureRule <|-- HandSignRule
+    GestureRule ..> Detection : creates
+    Detection --> Gesture
+    BodyFrame *-- Point
+    AudioController <|-- MemoryAudio
+    AudioController <|-- WindowsAudio
+    AudioAction ..> AudioController

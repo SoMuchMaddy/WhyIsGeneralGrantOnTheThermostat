@@ -2,7 +2,7 @@
 
 ## Problem statement
 
-TODO: 2 or 3 sentences. Who uses this program, and what problem does it solve?
+TODO: 2 or 3 sentences. Everybody uses this program and it solves several issues. First of all, if you have no keyboard, then it is a good way to preform system actions without one. Also it's fast regardless.
 
 ## User stories
 

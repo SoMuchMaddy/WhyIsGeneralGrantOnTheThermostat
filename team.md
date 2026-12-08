@@ -4,7 +4,7 @@
 
 | Name | Role(s) | AI tool used |
 | --- | --- | --- |
-| Maddy | Product Owner | TODO (ChatGPT, Gemini, Claude, Copilot, ...) |
+| Maddy | Product Owner | TODO (ChatGPT, Claude) |
 | TODO | Architect | TODO |
 | TODO | Developer | TODO |
 | TODO | Tester / QA | TODO |
